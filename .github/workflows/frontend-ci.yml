@@ -54,3 +54,12 @@ jobs:
         with:
           name: playwright-report
           path: playwright-report/
+
+  docker:
+    needs: quality
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build production image
+        run: docker build -t medcore-frontend:${{ github.sha }} .

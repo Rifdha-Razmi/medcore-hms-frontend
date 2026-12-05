@@ -1,0 +1,13 @@
+# Frontend service for the full-stack compose file in PRD §12.
+# Merge this block under `services:` of the root docker-compose.yml (next to postgres, redis, api, nginx).
+services:
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: https://api.medcore.local
+        NEXT_PUBLIC_SOCKET_URL: https://api.medcore.local
+        NEXT_PUBLIC_USE_MOCK_API: "false"
+    depends_on: [api]
+    restart: unless-stopped
+    expose: ["3000"]
