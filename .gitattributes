@@ -1,0 +1,6 @@
+# Keep LF line endings in the repo so Prettier passes on every OS (CI runs on Linux).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
