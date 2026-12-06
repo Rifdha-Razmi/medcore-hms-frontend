@@ -51,6 +51,15 @@ The browser talks only to the Next.js app. Pages call typed hooks in `services/*
 `lib/api-client.ts`. `NEXT_PUBLIC_USE_MOCK_API` decides where those requests land: the in-browser mock API
 (today's live demo) or the NestJS backend from PRD §08. Source: [`docs/architecture.svg`](docs/architecture.svg).
 
+## Screenshots
+
+|                                                                                                                                |                                                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| ![Sign in](docs/screenshots/01-login.png) <br> Sign in                                                                         | ![Receptionist — today's queue (dark mode)](docs/screenshots/02-reception.png) <br> Receptionist — today's queue (dark mode)             |
+| ![Doctor — encounter workspace](docs/screenshots/03-doctor-encounter.png) <br> Doctor — encounter workspace                    | ![Lab — results and senior approval (dark mode)](docs/screenshots/04-lab-results.png) <br> Lab — results and senior approval (dark mode) |
+| ![Accountant — invoice detail](docs/screenshots/05-invoice.png) <br> Accountant — invoice detail                               | ![Prescription PDF with digital signature](docs/screenshots/06-prescription-pdf.png) <br> Prescription PDF with digital signature        |
+| ![Hospital admin — analytics (dark mode)](docs/screenshots/07-admin-analytics.png) <br> Hospital admin — analytics (dark mode) | ![Patient portal (dark mode)](docs/screenshots/08-patient-portal.png) <br> Patient portal (dark mode)                                    |
+
 ## Tech stack (PRD §04)
 
 | Technology                           | Used for                                                              |
