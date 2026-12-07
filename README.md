@@ -43,6 +43,14 @@ to the real backend is a configuration change (see [Connecting the real backend]
 
 ---
 
+## Architecture
+
+![MedCore HMS frontend architecture](docs/architecture.png)
+
+The browser talks only to the Next.js app. Pages call typed hooks in `services/*.ts`, which go through
+`lib/api-client.ts`. `NEXT_PUBLIC_USE_MOCK_API` decides where those requests land: the in-browser mock API
+(today's live demo) or the NestJS backend from PRD §08. Source: [`docs/architecture.svg`](docs/architecture.svg).
+
 ## Tech stack (PRD §04)
 
 | Technology                           | Used for                                                              |
