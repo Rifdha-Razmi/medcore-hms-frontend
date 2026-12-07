@@ -1,5 +1,9 @@
 # MedCore HMS — Frontend
 
+[![Frontend CI](https://github.com/Rifdha-Razmi/medcore-hms-frontend/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/Rifdha-Razmi/medcore-hms-frontend/actions/workflows/frontend-ci.yml)
+
+**Live demo:** <https://medcore-hms-frontend-henna.vercel.app> — sign in with any [demo account](#demo-credentials-mock-mode).
+
 Hospital Management Platform (PRD v1.0) — **frontend application**.
 Role-aware clinical workspace for 9 roles: Super Admin, Hospital Admin, Doctor, Nurse, Receptionist, Lab Technician, Pharmacist, Accountant and Patient.
 
@@ -221,7 +225,8 @@ schemas, API client), `store`, `components/shared` and the auth components. `pnp
 
 ## Deployment
 
-- **Vercel** (PRD §12): import the repo, set the env vars above, framework preset _Next.js_.
+- **Vercel** (PRD §12): live at <https://medcore-hms-frontend-henna.vercel.app>. Every merge to `main` deploys to
+  production and every pull request gets a preview URL. Env: `NEXT_PUBLIC_USE_MOCK_API=true`, framework preset _Next.js_.
 - **Docker**: the image sets `BUILD_STANDALONE=true` to use Next.js standalone output (local builds don't, because it needs symlink rights on Windows). `docker build -t medcore-frontend --build-arg NEXT_PUBLIC_API_URL=https://api.example.com .`
   (standalone output, non-root user, health check). `docker-compose.frontend.yml` shows the `frontend`
   service to merge into the full-stack compose file behind Nginx.
